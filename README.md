@@ -61,6 +61,9 @@ is an assembler and disassembler for the Intel x86 architecture. Yasm is a full 
 > [PeachPy](https://github.com/Maratyszcza/PeachPy)
 is an x86-64 assembler embedded in Python which targets high-performance computing audience. PeachPy can generate object files or assembly listings for Windows, Linux, Mac OS X, Native Client, and Go from the same source
 
+> [assembly-repl](https://github.com/pirate/assembly-repl)
+provides native raw assembly, LLVM IR, C, C++, and Objective-C REPLs for macOS and Linux
+
 ### Self-hosted hex assemblers
 
 > [Richard's compiler bootstrap experiment](https://github.com/ras52/bootstrap) — This is an experiment in developing from scratch a working compiler, assembler, linker and library for a language similar to C. Contain: a tiny program for packing hexadecimal octets into binary and self-hosted assembler.
